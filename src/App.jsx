@@ -9,6 +9,8 @@ import { Routes, Route } from 'react-router-dom'
 import Home from './Pages/Home'
 import About from './Pages/About'
 import Contact from './Pages/Contact'
+import { ToastContainer } from 'react-toastify'
+import 'react-toastify/dist/ReactToastify.css';
 
 
 function App() {
@@ -16,20 +18,23 @@ function App() {
 
   return (
     <>
+
+      <Navbar />
+       <ToastContainer />
     
-      <Navbar/>
       <div>
         <Routes>
-          <Route path='/' element={<Home/>} />
-          <Route path='/about' element={<About/>} />
-          <Route path='/contact' element={<Contact/>} />
+          <Route path='/' element={<Home />} />
+          <Route path='/about' element={<About />} />
+          <Route path='/contact' element={<Contact />} />
 
         </Routes>
+        
 
       </div>
-      <Footer/>
+      <Footer />
 
-    
+
     </>
   )
 }
